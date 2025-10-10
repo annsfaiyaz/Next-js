@@ -1,4 +1,12 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {};
-
-export default nextConfig;
+const nextConfig = {
+    images: {
+      domains: [
+        "m.media-amazon.com",  // IMDb / Amazon images
+        "via.placeholder.com", // External fallback
+      ],
+    },
+  };
+  
+  export default nextConfig;
+  
