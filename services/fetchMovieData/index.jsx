@@ -3,7 +3,7 @@ export default async function fetchMovieData() {
   const options = {
     method: 'GET',
     headers: {
-      'x-rapidapi-key': 'fa6ed73b52mshb47fba24129362cp12b7b1jsn395d499d7677',
+      'x-rapidapi-key': process.env.RAPID_API_KEY,
       'x-rapidapi-host': 'imdb236.p.rapidapi.com',
       'Content-Type': 'application/json',
   },

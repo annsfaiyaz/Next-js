@@ -6,7 +6,7 @@ export default function Navbar() {
     const router = useRouter();
 
     return (
-        <nav className="bg-black/95 backdrop-blur-sm border-b border-gray-800 animate-fadeIn">
+        <nav className="bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 border-b border-gray-800 animate-fadeIn">
             <div className="flex flex-row justify-between items-center px-8 md:px-16 py-4 max-w-7xl mx-auto">
                 {/* Netflix Logo */}
                 <button 

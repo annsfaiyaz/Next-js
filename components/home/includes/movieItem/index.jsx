@@ -1,8 +1,8 @@
 'use client'
 
 import Image from "next/image"
-import { AppContext } from "../../../../context/AppContext";
 import { useContext, useState } from "react";
+import { AppContext } from "../../../../context/AppContext";
 import ReviewModal from "../reviewList/reviewModal";
 
 export default function MovieItem({ productData }) {
